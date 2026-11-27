@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://houstonbusinessbrokers.shop/sitemap.xml
+Sitemap: https://sellmanufacturingbusinesshouston.shop/sitemap.xml

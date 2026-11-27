@@ -1,0 +1,20 @@
+Houston Business Brokers — GMB image pack sources (checked 2026-11-27)
+
+All stock photos are illustrative only. They do NOT show Houston Business Brokers staff, clients, offices or completed transactions. None sourced from any Google Business Profile.
+
+Logo
+- logo/houston-business-brokers-logo.png — the website's own mark (public/favicon.svg geometry), rendered 1200x1200.
+
+Cover photos (cropped to 16:9, 1920x1080) — Unsplash License: https://unsplash.com/license
+- cover-1.jpg — https://unsplash.com/photos/lZXX-QVdyXY (by @silverkblack)
+- cover-2.jpg — https://unsplash.com/photos/4mEyvORkbN0 (by @minaslens)
+- cover-3.jpg — https://unsplash.com/photos/n95VMLxqM2I (by Cytonn Photography)
+- cover-4.jpg — https://unsplash.com/photos/oWp_brmeBdQ (by @silverkblack)
+
+Business photos — Unsplash License: https://unsplash.com/license
+- business-1.jpg — https://unsplash.com/photos/FsQ0fGd4Xfw (by Centre for Ageing Better)
+- business-2.jpg — https://unsplash.com/photos/24HcJhf0u6M (by Ellicia)
+- business-3.jpg — https://unsplash.com/photos/_XeQ8XEWb4Q (by Radission US)
+- business-4.jpg — https://unsplash.com/photos/qFSQFSmfZkA (by @miinrad)
+
+Website-only images: Sunny Datta portrait (provided by the advisor, from SellHVACBusiness.com); Houston skyline by Ed Uthman, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Houston_Downtown_Skyline_2010.JPG
