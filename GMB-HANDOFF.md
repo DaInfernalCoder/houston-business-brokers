@@ -33,7 +33,7 @@ Local business-brokerage website + GMB pack for **Houston Business Brokers**, fe
 - [x] GMB pack (logo, 4 covers, 4 photos, SOURCES.txt, GMB-INFO.txt minus address)
 - [ ] Verify custom-domain HTTPS after propagation (check_live.py)
 - [ ] Address → GMB-INFO, GeoStamp addresses.json, /make queue
-- [ ] GHL call routing for +1 346-724-4931 (no destination set yet)
+- [x] GHL routing: own IVR "IVR — M&A Business Sale" (0fc467b3…) → Venah; Slack "someone's calling to sell their business- M&A" (record: _GMB Operations/ivr/ma-business-sale-2026-11-27.json)
 - [ ] TREC IABS form link (needs Sunny's completed IABS)
 - [ ] Search Console Domain property TXT
 
