@@ -9,7 +9,7 @@ Local business-brokerage website + GMB pack for **Houston Business Brokers**, fe
 - City/state: Houston, Texas
 - Primary domain: sellmanufacturingbusinesshouston.shop — owner switched to it 2026-11-27; Spaceship 1 yr, high privacy, auto-renew OFF, expires 2027-11-27. Cloudflare zone 5bc550640da277d848a1dc517d1791b0; www 308 → apex.
 - Old domain houstonbusinessbrokers.shop (also bought 2026-11-27, auto-renew OFF): Cloudflare zone 01a2f47160f896cf6f7451d2da050796, apex+www 301 → new domain. (.com taken since 2001.)
-- Phone: +1 346-724-4931 — new GHL Home Service number bought 2026-11-27 ($1.15/mo). Friendly name "Houston Business Brokers", Call Connect off, whisper "Houston Business Brokers".
+- Phone: +1 346-724-4931 — new GHL Home Service number bought 2026-11-27 ($1.15/mo). Friendly name + whisper "Houston Manufacturing Business Brokers" (renamed 2026-11-27), Call Connect off.
 - Advisor: Sunny Datta, MBA, CBI, CM&AP · Managing Partner, M&A Business Advisors® · TREC # 747658 (copied from SellHVACBusiness.com; source profile https://mabusinessadvisors.com/sunnydatta/).
 - Booking link: Sunny's Calendly discovery call https://calendly.com/sunnymabusinessadvisors/new-meeting (car-detailing Cal.com link does not fit a brokerage).
 - Address: deferred by owner ("no address for now"). GeoStamp + /make queue wait for it.
