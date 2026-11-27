@@ -1,20 +1,20 @@
-Houston Business Brokers — GMB image pack sources (checked 2026-11-27)
+Houston Manufacturing Business Brokers — GMB image pack sources (rebuilt 2026-11-27)
 
-All stock photos are illustrative only. They do NOT show Houston Business Brokers staff, clients, offices or completed transactions. None sourced from any Google Business Profile.
+All photos are public-domain historical/documentary images (Library of Congress / U.S. Navy). They do NOT show Houston Manufacturing Business Brokers staff, clients, facilities or transactions. None sourced from any Google Business Profile. Film borders cropped; resized.
 
 Logo
-- logo/houston-business-brokers-logo.png — the website's own mark (public/favicon.svg geometry), rendered 1200x1200.
+- logo/houston-business-brokers-logo.png — the site's own hex-nut "HB" mark (public/favicon.svg), rendered 1200x1200.
 
-Cover photos (cropped to 16:9, 1920x1080) — Unsplash License: https://unsplash.com/license
-- cover-1.jpg — https://unsplash.com/photos/lZXX-QVdyXY (by @silverkblack)
-- cover-2.jpg — https://unsplash.com/photos/4mEyvORkbN0 (by @minaslens)
-- cover-3.jpg — https://unsplash.com/photos/n95VMLxqM2I (by Cytonn Photography)
-- cover-4.jpg — https://unsplash.com/photos/oWp_brmeBdQ (by @silverkblack)
+Cover photos (16:9, 1920x1080)
+- cover-1.jpg — Houston Ship Channel aerial, 2014, Carol M. Highsmith, LOC, public domain: https://commons.wikimedia.org/wiki/File:Aerial_view_in_2014_of_the_Houston_Ship_Channel_and_surrounding_energy_facilities_in_Houston,_Texas_LCCN2014632254.tif
+- cover-2.jpg — Turret lathe operator, 1942, Alfred T. Palmer (OWI), LOC, public domain: https://commons.wikimedia.org/wiki/File:In_North_American%27s_modern_machine_shop,_another_aircraft_part_is_finished_on_a_huge_turret_lathe,_N(orth)_A(merican)_Aviation,_Inc.,_Inglewood,_Calif._LCCN2017878514.tif
+- cover-3.jpg — Houston Ship Channel terminals, 2014, Carol M. Highsmith, LOC, public domain: https://commons.wikimedia.org/wiki/File:Aerial_view_in_2014_of_the_Houston_Ship_Channel_and_surrounding_energy_facilities_in_Houston,_Texas_LCCN2014632248.tif
+- cover-4.jpg — Machinist, 1942, Alfred T. Palmer (OWI), LOC, public domain: https://commons.wikimedia.org/wiki/File:Woman_machinist,_Douglas_Aircraft_Company,_Long_Beach,_Calif._LCCN2017878923.jpg
 
-Business photos — Unsplash License: https://unsplash.com/license
-- business-1.jpg — https://unsplash.com/photos/FsQ0fGd4Xfw (by Centre for Ageing Better)
-- business-2.jpg — https://unsplash.com/photos/24HcJhf0u6M (by Ellicia)
-- business-3.jpg — https://unsplash.com/photos/_XeQ8XEWb4Q (by Radission US)
-- business-4.jpg — https://unsplash.com/photos/qFSQFSmfZkA (by @miinrad)
+Business photos
+- business-1.jpg — Welder, 1943, Howard R. Hollem (OWI), LOC, public domain: https://commons.wikimedia.org/wiki/File:Enola_O%27Connell,_age_32,_widow_and_mother_of_one_child,_ex-housewife,_now_only_woman_welder_at_Heil_and_Co.,_Milwaukee,_Wisc._LCCN2017878346.tif
+- business-2.jpg — Machinists assembling a marine engine, 1941, National Museum of the U.S. Navy, public domain: https://commons.wikimedia.org/wiki/File:Machinists_assembling_the_supercharger_to_a_marine_engine_for_Mosquito_boat,_1941_(26578613435).jpg
+- business-3.jpg — Houston Ship Channel aerial, 2014, Carol M. Highsmith, LOC, public domain: https://commons.wikimedia.org/wiki/File:Aerial_view_in_2014_of_the_Houston_Ship_Channel_and_surrounding_energy_facilities_in_Houston,_Texas_LCCN2014632252.tif
+- business-4.jpg — Houston Ship Channel aerial, 2014, Carol M. Highsmith, LOC, public domain: https://commons.wikimedia.org/wiki/File:Aerial_view_in_2014_of_the_Houston_Ship_Channel_and_surrounding_energy_facilities_in_Houston,_Texas_LCCN2014632186.tif
 
-Website-only images: Sunny Datta portrait (provided by the advisor, from SellHVACBusiness.com); Houston skyline by Ed Uthman, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Houston_Downtown_Skyline_2010.JPG
+Website-only: Sunny Datta portrait (provided by the advisor).

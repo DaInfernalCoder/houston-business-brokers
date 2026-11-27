@@ -4,7 +4,7 @@
 Local business-brokerage website + GMB pack for **Houston Business Brokers**, featuring advisor Sunny Datta (photo + credentials in footer), hosted on Cloudflare.
 
 ## Confirmed facts
-- Business name: Houston Business Brokers
+- Business name: Houston Manufacturing Business Brokers (renamed 2026-11-27 from Houston Business Brokers to match the manufacturing domain)
 - Service: business brokerage (selling a business, valuation, buyer/acquisition help, M&A advisory)
 - City/state: Houston, Texas
 - Primary domain: sellmanufacturingbusinesshouston.shop — owner switched to it 2026-11-27; Spaceship 1 yr, high privacy, auto-renew OFF, expires 2027-11-27. Cloudflare zone 5bc550640da277d848a1dc517d1791b0; www 308 → apex.
@@ -36,6 +36,11 @@ Local business-brokerage website + GMB pack for **Houston Business Brokers**, fe
 - [x] GHL routing: own IVR "IVR — M&A Business Sale" (0fc467b3…) → Venah; Slack "someone's calling to sell their business- M&A" (record: _GMB Operations/ivr/ma-business-sale-2026-11-27.json)
 - [ ] TREC IABS form link (needs Sunny's completed IABS)
 - [ ] Search Console Domain property TXT
+
+## Design (rebuilt 2026-11-27)
+- Industrial shop-document direction: hex-nut HB mark with torque stripe; palette machine green #47604f, safety orange #e2531f, vellum #e8e9e1, graphite #1b1c19; Big Shoulders Display / Literata / Martian Mono.
+- Signature sections: parts list (who we serve), incoming-inspection sheet (what buyers check), routing sheet OP 010–060 (process), footer as drawing title block with Sunny's photo/credentials/TREC #.
+- Photos: public-domain LOC Kodachromes (Palmer 1942, Hollem 1943) + Carol M. Highsmith 2014 Ship Channel aerials; credits at /credits.
 
 ## Next action
 Get address + call-routing decision from Sumit; then verify custom domain once NS propagate.

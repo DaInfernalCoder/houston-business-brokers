@@ -1,4 +1,4 @@
-# Houston Business Brokers
+# Houston Manufacturing Business Brokers
 
 Static site for https://sellmanufacturingbusinesshouston.shop — served by Cloudflare Worker `houston-business-brokers` (static assets from `public/`).
 
