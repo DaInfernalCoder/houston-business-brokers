@@ -7,27 +7,35 @@ Local business-brokerage website + GMB pack for **Houston Business Brokers**, fe
 - Business name: Houston Business Brokers
 - Service: business brokerage (selling a business, valuation, buyer/acquisition help, M&A advisory)
 - City/state: Houston, Texas
-- Domain: houstonbusinessbrokers.shop — registered 2026-11-27 via Spaceship, 1 year, high privacy, auto-renew OFF, expires 2027-11-27. (.com is taken since 2001.)
+- Primary domain: sellmanufacturingbusinesshouston.shop — owner switched to it 2026-11-27; Spaceship 1 yr, high privacy, auto-renew OFF, expires 2027-11-27. Cloudflare zone 5bc550640da277d848a1dc517d1791b0; www 308 → apex.
+- Old domain houstonbusinessbrokers.shop (also bought 2026-11-27, auto-renew OFF): Cloudflare zone 01a2f47160f896cf6f7451d2da050796, apex+www 301 → new domain. (.com taken since 2001.)
 - Phone: +1 346-724-4931 — new GHL Home Service number bought 2026-11-27 ($1.15/mo). Friendly name "Houston Business Brokers", Call Connect off, whisper "Houston Business Brokers".
 - Advisor: Sunny Datta, MBA, CBI, CM&AP · Managing Partner, M&A Business Advisors® · TREC # 747658 (copied from SellHVACBusiness.com; source profile https://mabusinessadvisors.com/sunnydatta/).
 - Booking link: Sunny's Calendly discovery call https://calendly.com/sunnymabusinessadvisors/new-meeting (car-detailing Cal.com link does not fit a brokerage).
-- Address: **NOT CONFIRMED** — needed for GMB-INFO.txt and footer.
+- Address: deferred by owner ("no address for now"). GeoStamp + /make queue wait for it.
 
 ## Truth constraints
 - No invented deals, prices, fees, customer counts, guarantees, or reviews. Testimonials only those attributed on Sunny's public advisor profile.
 - Stock photos (Unsplash) are illustrative, never presented as clients or deals.
 - Phone + booking only; no forms/email.
 
-## Tasks
-- [x] Domain registered + verified settings
-- [x] GHL number bought + named
-- [ ] Site built + preflight + browser QA
-- [ ] GitHub repo + Actions deploy to Cloudflare Worker
-- [ ] Cloudflare zone, apex + www custom domains, Spaceship nameservers
-- [ ] GMB pack (GMB-INFO.txt, logo, 4 covers, 4 photos, SOURCES.txt)
-- [ ] GeoStamp address + /make queue (needs address)
-- [ ] GHL number call routing decision (currently no team member / forward set)
-- [ ] Search Console TXT prompt
+## Hosting
+- GitHub: https://github.com/DaInfernalCoder/houston-business-brokers (public), push to main → Actions → Worker `houston-business-brokers` (verified 3 successful runs).
+- Fallback: https://houston-business-brokers.sumit-gmb-sites.workers.dev
+- Both zones Free plan; Cloudflare NS hasslo/vivienne saved at Spaceship for both domains; public propagation pending as of 2026-11-27.
 
-## Current state / next action
-Building static site in `public/`.
+## Tasks
+- [x] Domains registered + verified settings
+- [x] GHL number bought + named
+- [x] Site built, preflight PASS, desktop/mobile QA (no overflow, no console errors)
+- [x] GitHub repo + Actions deploy
+- [x] Zones, apex+www custom domains, redirects, Spaceship NS
+- [x] GMB pack (logo, 4 covers, 4 photos, SOURCES.txt, GMB-INFO.txt minus address)
+- [ ] Verify custom-domain HTTPS after propagation (check_live.py)
+- [ ] Address → GMB-INFO, GeoStamp addresses.json, /make queue
+- [ ] GHL call routing for +1 346-724-4931 (no destination set yet)
+- [ ] TREC IABS form link (needs Sunny's completed IABS)
+- [ ] Search Console Domain property TXT
+
+## Next action
+Get address + call-routing decision from Sumit; then verify custom domain once NS propagate.
