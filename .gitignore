@@ -1,0 +1,8 @@
+.DS_Store
+.env*
+.wrangler/
+node_modules/
+cover-photos/
+business-photos/
+logo/
+_staging/

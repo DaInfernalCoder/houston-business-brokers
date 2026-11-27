@@ -1,0 +1,10 @@
+{
+  "name": "houston-business-brokers",
+  "account_id": "bb8bd238dc1fcb3cb43ca82e6fe2425c",
+  "compatibility_date": "2026-11-24",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
